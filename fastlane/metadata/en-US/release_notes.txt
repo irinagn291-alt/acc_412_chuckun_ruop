@@ -1,0 +1,1 @@
+Create bird albums, save dated portraits with optional observations, and see which weeks have photos. Compare two portraits with a draggable divider and share a PDF contact sheet.

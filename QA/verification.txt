@@ -1,0 +1,45 @@
+Chuckun Ruop — QA audit
+
+Build and localization
+The iOS application, its embedded watchOS application and the UI test harness built with two jobs.
+The table comparison below reads the finished application bundles. It covers the 15 Tier-1 locale selections and the existing Russian localization. Regional English keeps US English as the fallback, while regional English and French retain system date and number formats.
+Shuttle.app / Localizable: 222 entries × 16 locales.
+Shuttle.app / InfoPlist: 4 entries × 16 locales.
+Shuttle.app / PortraitContent: 100 entries × 16 locales.
+ShuttleWatch.app / Localizable: 222 entries × 16 locales.
+ShuttleWatch.app / InfoPlist: 4 entries × 16 locales.
+Verified localized formatting placeholders, per-locale display name, launch configuration and 100 content IDs.
+
+System language-resolution results
+da-DK → da PASS
+de-DE → de PASS
+en-AU → en-AU PASS
+en-CA → en-CA PASS
+en-GB → en-GB PASS
+en-US → en PASS
+es-MX → en PASS
+fi-FI → fi PASS
+fr-CA → fr-CA PASS
+fr-FR → fr PASS
+it-IT → it PASS
+ja-JP → ja PASS
+ko-KR → ko PASS
+nb-NO → nb PASS
+nl-NL → nl PASS
+ru-RU → ru PASS
+sv-SE → sv PASS
+Development language: en
+
+Native archive and PDF checks
+PASS: Eight entries, two independent albums, persisted media, chronology, missed weeks, completed challenge and season, 100 distinct prompt IDs
+PASS: Real UIKit PDFs preserve two separate albums, their dates and captions, and chronological reading order
+
+Review notes
+All 100 assignment and observation IDs were preserved. Their text was rewritten against the English source in each non-English language. The audit also corrected the primary buttons, opacity controls, comparison directions, seasonal challenge, permission messages and destructive reset captions. The less common archived-diary screens have key coverage but have not had a native-speaker review in every language.
+The home screen offers a direct route to adding a portrait. The introductory illustration and controls separate in landscape. The utility has no soundtrack or automatic effects. Optional voice notes remain available.
+
+Simulator evidence
+Captured the original en-US iPhone home with two populated albums and confirmed the “1 portraits” regression. The updated en-US home shows “1 portrait” and adds a direct Add portrait action. The German and Japanese iPhone home captures show localized labels, dates and counts. Maple and Clover are test profiles with generated photo fixtures.
+The iPhone completed 17 of 17 tests. This covered forward and backward onboarding, Skip and relaunch, a real Photos import, opacity overlay, comparison, PDF preparation and weekly challenge completion. The trimmed 13.36-second recording shows the forward and slow reverse transitions.
+The first iPad run completed 16 of 17 tests, including the final onboarding action opening the first-portrait editor. The comparison sheet closed during the slider interaction. The audit moved comparison to a full-screen presentation and made the entire Open album row tappable. The focused Photos-to-PDF workflow passed on both iPhone and iPad with these fixes. The English overview contains eight reviewed captures from that build.
+Live camera alignment still requires a physical device. No publication or icon changes were made.
