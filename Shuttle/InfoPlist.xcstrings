@@ -1,406 +1,422 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "CFBundleDisplayName": {
-      "localizations": {
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "comment" : "Bundle display name",
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "en-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "en-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "fr-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "nb": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         }
       }
     },
-    "CFBundleName": {
-      "localizations": {
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+    "CFBundleName" : {
+      "comment" : "Bundle name",
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "en-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "en-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "fr-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "nb": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop"
           }
         }
       }
     },
-    "NSCameraUsageDescription": {
-      "localizations": {
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop bruger kameraet til at tage portrætter til hver fugls album."
+    "NSCameraUsageDescription" : {
+      "comment" : "Privacy - Camera Usage Description",
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop bruger kameraet til at tage portrætter til hver fugls album. Du kan også vedhæfte et nyt foto eller en ny video i en formular."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop verwendet die Kamera, um Fotos für die Alben deiner Vögel aufzunehmen."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop verwendet die Kamera, um Fotos für die Alben deiner Vögel aufzunehmen. Du kannst auch ein neues Foto oder Video an ein Formular anhängen."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop uses the camera to take portraits for each bird’s album."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop uses the camera to take portraits for each bird’s album. You can also attach a new photo or video to a form."
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop uses the camera to take portraits for each bird’s album."
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop uses the camera to take portraits for each bird’s album. You can also attach a new photo or video to a form."
           }
         },
-        "en-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop uses the camera to take portraits for each bird’s album."
+        "en-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop uses the camera to take portraits for each bird’s album. You can also attach a new photo or video to a form."
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop uses the camera to take portraits for each bird’s album."
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop uses the camera to take portraits for each bird’s album. You can also attach a new photo or video to a form."
           }
         },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop käyttää kameraa lintukohtaisten albumikuvien ottamiseen."
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop käyttää kameraa lintukohtaisten albumikuvien ottamiseen. Voit myös liittää lomakkeeseen uuden kuvan tai videon."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop utilise l’appareil photo pour prendre des portraits pour l’album de chaque oiseau."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop utilise l’appareil photo pour prendre des portraits pour l’album de chaque oiseau. Vous pouvez aussi joindre une nouvelle photo ou vidéo à un formulaire."
           }
         },
-        "fr-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop utilise l’appareil photo pour prendre des portraits pour l’album de chaque oiseau."
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop utilise l’appareil photo pour prendre des portraits pour l’album de chaque oiseau. Vous pouvez aussi joindre une nouvelle photo ou vidéo à un formulaire."
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop usa la fotocamera per scattare ritratti per l’album di ogni uccello."
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop usa la fotocamera per scattare ritratti per l’album di ogni uccello. Puoi anche allegare una nuova foto o un nuovo video a un modulo."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruopは、鳥ごとのアルバムに入れる写真を撮るためにカメラを使用します。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruopは、鳥ごとのアルバムに入れる写真を撮るためにカメラを使用します。 フォームに添付する写真や動画も撮影できます。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop은 새별 앨범에 넣을 사진을 찍기 위해 카메라를 사용합니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop은 새별 앨범에 넣을 사진을 찍기 위해 카메라를 사용합니다. 양식에 첨부할 사진이나 동영상을 촬영할 수도 있습니다."
           }
         },
-        "nb": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop bruker kameraet til å ta portretter til hver fugls album."
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop bruker kameraet til å ta portretter til hver fugls album. Du kan også legge ved et nytt bilde eller en ny video i et skjema."
           }
         },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop gebruikt de camera om portretten voor elk vogelalbum te maken."
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop gebruikt de camera om portretten voor elk vogelalbum te maken. Je kunt ook een nieuwe foto of video aan een formulier toevoegen."
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop использует камеру, чтобы делать снимки для альбома каждой птицы."
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop использует камеру, чтобы делать снимки для альбома каждой птицы. Также можно снять фото или видео и прикрепить его к форме."
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop använder kameran för att ta porträtt till varje fågels album."
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop använder kameran för att ta porträtt till varje fågels album. Du kan också bifoga ett nytt foto eller en ny video i ett formulär."
           }
         }
       }
     },
-    "NSMicrophoneUsageDescription": {
-      "localizations": {
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop bruger mikrofonen, når du vælger at optage en observation som en stemmenote."
+    "NSMicrophoneUsageDescription" : {
+      "comment" : "Privacy - Microphone Usage Description",
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop bruger mikrofonen, når du vælger at optage en observation som en stemmenote. Du kan også optage lyd til en video, som du vedhæfter i en formular."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop verwendet das Mikrofon, wenn du eine Beobachtung als Sprachnotiz aufzeichnest."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop verwendet das Mikrofon, wenn du eine Beobachtung als Sprachnotiz aufzeichnest. Du kannst auch Ton für ein Video aufnehmen, das du an ein Formular anhängst."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop records a voice note when you choose to record an observation."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop records a voice note when you choose to record an observation. You can also record sound for a video attached to a form."
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop records a voice note when you choose to record an observation."
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop records a voice note when you choose to record an observation. You can also record sound for a video attached to a form."
           }
         },
-        "en-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop records a voice note when you choose to record an observation."
+        "en-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop records a voice note when you choose to record an observation. You can also record sound for a video attached to a form."
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop records a voice note when you choose to record an observation."
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop records a voice note when you choose to record an observation. You can also record sound for a video attached to a form."
           }
         },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop käyttää mikrofonia, kun päätät tallentaa havainnon äänimuistiona."
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop käyttää mikrofonia, kun päätät tallentaa havainnon äänimuistiona. Voit myös tallentaa ääntä lomakkeeseen liitettävään videoon."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop utilise le microphone lorsque vous choisissez d’enregistrer une observation à la voix."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop utilise le microphone lorsque vous choisissez d’enregistrer une observation à la voix. Vous pouvez aussi enregistrer le son d’une vidéo à joindre à un formulaire."
           }
         },
-        "fr-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop utilise le microphone lorsque vous choisissez d’enregistrer une observation à la voix."
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop utilise le microphone lorsque vous choisissez d’enregistrer une observation à la voix. Vous pouvez aussi enregistrer le son d’une vidéo à joindre à un formulaire."
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop usa il microfono quando scegli di registrare un’osservazione vocale."
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop usa il microfono quando scegli di registrare un’osservazione vocale. Puoi anche registrare l’audio di un video da allegare a un modulo."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruopは、観察内容を音声メモとして録音するときにマイクを使用します。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruopは、観察内容を音声メモとして録音するときにマイクを使用します。 フォームに添付する動画の音声も録音できます。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop은 관찰 내용을 음성 메모로 녹음할 때 마이크를 사용합니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop은 관찰 내용을 음성 메모로 녹음할 때 마이크를 사용합니다. 양식에 첨부할 동영상의 소리를 녹음할 수도 있습니다."
           }
         },
-        "nb": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop bruker mikrofonen når du velger å spille inn en observasjon som et talenotat."
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop bruker mikrofonen når du velger å spille inn en observasjon som et talenotat. Du kan også ta opp lyd til en video du legger ved i et skjema."
           }
         },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop gebruikt de microfoon wanneer je een observatie als spraaknotitie opneemt."
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop gebruikt de microfoon wanneer je een observatie als spraaknotitie opneemt. Je kunt ook geluid opnemen bij een video die je aan een formulier toevoegt."
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop использует микрофон, когда вы записываете голосовое наблюдение."
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop использует микрофон, когда вы записываете голосовое наблюдение. Также можно записать звук для видео, которое вы прикрепляете к форме."
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuckun Ruop använder mikrofonen när du väljer att spela in en observation som en röstanteckning."
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckun Ruop använder mikrofonen när du väljer att spela in en observation som en röstanteckning. Du kan också spela in ljud till en video som du bifogar i ett formulär."
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryUsageDescription" : {
+      "comment" : "Privacy - Photo Library Usage Description",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Choose photos or videos from your library to attach to a form."
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }

@@ -20,6 +20,7 @@
 		388D266D6744764344E3771F /* ReviewLaunch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BAE32399E9743846F380587 /* ReviewLaunch.swift */; };
 		3D5DCE8DAA0967634E99161C /* ShedFoldReducer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B6841D39CF815C258523D67 /* ShedFoldReducer.swift */; };
 		42BBBD47D286A19DE5B51CB4 /* OnThisDayMatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6E5F66F45E956D10809D712 /* OnThisDayMatcher.swift */; };
+		43430888A23DC48189A1DD5A /* LaunchContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = C611F54188E186A1E98F613E /* LaunchContent.swift */; };
 		491752636445DE32F35A65A5 /* HubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A739BD015311F2958EE2310F /* HubView.swift */; };
 		4CF9D5EB1A844948CBF6DE16 /* DynamicsRailLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9052F8124105D765B9FA2B6 /* DynamicsRailLayout.swift */; };
 		553DE73D562BFAECB9A6B6A0 /* PassMediaStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82C4B4BD546D9EB2A43D6743 /* PassMediaStore.swift */; };
@@ -45,10 +46,12 @@
 		C3E8A17DE99B8FC640183D83 /* DynamicsRailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F28E3F5A1CAAB6036CD9FE0 /* DynamicsRailView.swift */; };
 		C6505E08383B96625403C27E /* OnThisDaySheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FFF8402F03F7C84DC680D47 /* OnThisDaySheetView.swift */; };
 		C898F78A91F32DDEAAB8ADE5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A2DD1F568FACDC77F7873F16 /* Assets.xcassets */; };
+		CA24C4D5169B18833089767C /* BlackResources.bundle in Resources */ = {isa = PBXBuildFile; fileRef = EB96013EA874361DD18B471C /* BlackResources.bundle */; };
 		DB848149CD42D36C43201678 /* ShuttleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39D6A329F0DDBE34F72961D9 /* ShuttleTests.swift */; };
 		DDFDCB5CD3720550D9AE0466 /* PortraitEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8D1FAE69AC4D5DE58084209 /* PortraitEditor.swift */; };
 		E41AAA5AC92BF189FC4C28A1 /* ShedComposerBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 749B36B80D12E6D056F597A5 /* ShedComposerBar.swift */; };
 		E71E459A3FE4D0A14217290D /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 6AD56AD3B5C74DD643B1DCA8 /* Localizable.xcstrings */; };
+		F933C286265DEE64512EB802 /* WebViewIntegration.swift in Sources */ = {isa = PBXBuildFile; fileRef = E457D4A32D9DF7D2057B4DB6 /* WebViewIntegration.swift */; };
 		FC5C27D79F5F48E66D0B7090 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95A033986AEC795791031CAF /* ContentView.swift */; };
 		FEE8F766CCD7C7F7EDA666BE /* ReviewPhotos.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C066C9B1A7C7D72273A026D /* ReviewPhotos.swift */; };
 		FF0D1807532B99E777BBF2B9 /* ShuttleStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9ADE82B396311F9FE323D07B /* ShuttleStore.swift */; };
@@ -125,11 +128,14 @@
 		BE4F5DEB06CA527DC65B4E0E /* WatchRoot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchRoot.swift; sourceTree = "<group>"; };
 		C0C13AB56B052961BAA24B5B /* PortraitPrompts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortraitPrompts.swift; sourceTree = "<group>"; };
 		C0CB7D430175ED42FE564B63 /* ShuttleArchiveStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShuttleArchiveStore.swift; sourceTree = "<group>"; };
+		C611F54188E186A1E98F613E /* LaunchContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchContent.swift; sourceTree = "<group>"; };
 		C9B6A659102CAE2FE49A0EAF /* ShuttleWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ShuttleWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		CE983C4459D4FDBB510EE038 /* VoiceRecorderController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceRecorderController.swift; sourceTree = "<group>"; };
 		DBE98DBE0EF765E044FD34EB /* FlockArchive.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlockArchive.swift; sourceTree = "<group>"; };
+		E457D4A32D9DF7D2057B4DB6 /* WebViewIntegration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebViewIntegration.swift; sourceTree = "<group>"; };
 		E8D4320B09F2AE56C00250F4 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
 		E9F226F23F8DE5432CF24992 /* ShuttleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShuttleApp.swift; sourceTree = "<group>"; };
+		EB96013EA874361DD18B471C /* BlackResources.bundle */ = {isa = PBXFileReference; lastKnownFileType = wrapper.cfbundle; path = BlackResources.bundle; sourceTree = "<group>"; };
 		EECC0847600455143C53C3D9 /* SettingsSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsSheetView.swift; sourceTree = "<group>"; };
 		FA439693A54CF4A0BA92F697 /* FlockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlockView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -248,6 +254,16 @@
 			path = PassMark;
 			sourceTree = "<group>";
 		};
+		B70129C4DC41D33C5B13E0C6 /* Black */ = {
+			isa = PBXGroup;
+			children = (
+				EB96013EA874361DD18B471C /* BlackResources.bundle */,
+				C611F54188E186A1E98F613E /* LaunchContent.swift */,
+				E457D4A32D9DF7D2057B4DB6 /* WebViewIntegration.swift */,
+			);
+			path = Black;
+			sourceTree = "<group>";
+		};
 		B716CA8F6D7F5547C85874CF /* Bead */ = {
 			isa = PBXGroup;
 			children = (
@@ -260,6 +276,7 @@
 		BFF2F6FB9234F0B609362C8B = {
 			isa = PBXGroup;
 			children = (
+				B70129C4DC41D33C5B13E0C6 /* Black */,
 				57CC590F9418DE600DE6325A /* Shuttle */,
 				37F04047804A5E363DE3B2B3 /* ShuttleTests */,
 				1748A3FB75AC9805BDD3A105 /* ShuttleWatch */,
@@ -444,6 +461,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				03808E4056C739B2A073A3EA /* Assets.xcassets in Resources */,
+				CA24C4D5169B18833089767C /* BlackResources.bundle in Resources */,
 				98615235AC8DB9E12026AD21 /* InfoPlist.xcstrings in Resources */,
 				2D71FA83DFC98A7DD52AB54A /* LaunchScreen.storyboard in Resources */,
 				E71E459A3FE4D0A14217290D /* Localizable.xcstrings in Resources */,
@@ -478,6 +496,7 @@
 				A3D8C0ADA2BD96576566F5E7 /* FlockView.swift in Sources */,
 				15BFE9F75962D53A1DF84EA2 /* GallerySheetView.swift in Sources */,
 				491752636445DE32F35A65A5 /* HubView.swift in Sources */,
+				43430888A23DC48189A1DD5A /* LaunchContent.swift in Sources */,
 				42BBBD47D286A19DE5B51CB4 /* OnThisDayMatcher.swift in Sources */,
 				2E8A827A16C85EC1CE84245D /* OnThisDaySheetPanel.swift in Sources */,
 				C6505E08383B96625403C27E /* OnThisDaySheetView.swift in Sources */,
@@ -501,6 +520,7 @@
 				58A41632833EF5D5F77CCBAF /* ThreadSheetView.swift in Sources */,
 				BABEEB3E392B110DCDB9E53D /* VoiceRecorderController.swift in Sources */,
 				96BA54D36560B951EAC23064 /* WarpChipView.swift in Sources */,
+				F933C286265DEE64512EB802 /* WebViewIntegration.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -545,11 +565,12 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Config/WebInfo.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Chuckun Ruop";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
-				INFOPLIST_KEY_NSCameraUsageDescription = "Chuckun Ruop uses the camera to take portraits for each bird’s album.";
-				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Chuckun Ruop records a voice note when you choose to record an observation.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Chuckun Ruop uses the camera to take portraits for each bird’s album. Use the camera to take a photo or video to attach to a form.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Chuckun Ruop records a voice note when you choose to record an observation. Use the microphone to record sound in a video you attach to a form.";
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIRequiresFullScreen = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -572,6 +593,7 @@
 		3AD1D407D3173EC70B3F3354 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -661,11 +683,12 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Config/WebInfo.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Chuckun Ruop";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
-				INFOPLIST_KEY_NSCameraUsageDescription = "Chuckun Ruop uses the camera to take portraits for each bird’s album.";
-				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Chuckun Ruop records a voice note when you choose to record an observation.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Chuckun Ruop uses the camera to take portraits for each bird’s album. Use the camera to take a photo or video to attach to a form.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Chuckun Ruop records a voice note when you choose to record an observation. Use the microphone to record sound in a video you attach to a form.";
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIRequiresFullScreen = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -688,6 +711,7 @@
 		C40767A61807D29111147769 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;

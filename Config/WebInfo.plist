@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>Native navigation</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>com.shuttle.shed</string>
+			</array>
+		</dict>
+	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>Chuckun Ruop uses the camera to take portraits for each bird’s album. Use the camera to take a photo or video to attach to a form.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Chuckun Ruop records a voice note when you choose to record an observation. Use the microphone to record sound in a video you attach to a form.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Choose photos or videos from your library to attach to a form.</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+</dict>
+</plist>

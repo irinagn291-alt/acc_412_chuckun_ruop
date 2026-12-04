@@ -8,15 +8,17 @@ enum AppIdentity {
 struct ShuttleApp: App {
     var body: some Scene {
         WindowGroup {
-            #if DEBUG && targetEnvironment(simulator)
-            if let key = ReviewLaunch.captureKey {
-                ReviewFlockRoot(key: key)
-            } else {
+            LaunchContent {
+                #if DEBUG && targetEnvironment(simulator)
+                if let key = ReviewLaunch.captureKey {
+                    ReviewFlockRoot(key: key)
+                } else {
+                    FlockRoot()
+                }
+                #else
                 FlockRoot()
+                #endif
             }
-            #else
-            FlockRoot()
-            #endif
         }
     }
 }

@@ -15,6 +15,7 @@ targets:
     type: application
     platform: iOS
     sources:
+    - path: Black
     - path: Shuttle
     dependencies:
     - target: ShuttleWatch
@@ -23,6 +24,7 @@ targets:
     - path: PrivacyInfo.xcprivacy
     settings:
       base:
+        INFOPLIST_FILE: Config/WebInfo.plist
         PRODUCT_BUNDLE_IDENTIFIER: com.shuttle.shed
         PRODUCT_NAME: Shuttle
         GENERATE_INFOPLIST_FILE: 'YES'
@@ -33,8 +35,8 @@ targets:
         INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
         INFOPLIST_KEY_UIRequiresFullScreen: 'YES'
         INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.lifestyle
-        INFOPLIST_KEY_NSCameraUsageDescription: Chuckun Ruop uses the camera to take portraits for each bird’s album.
-        INFOPLIST_KEY_NSMicrophoneUsageDescription: Chuckun Ruop records a voice note when you choose to record an observation.
+        INFOPLIST_KEY_NSCameraUsageDescription: Chuckun Ruop uses the camera to take portraits for each bird’s album. Use the camera to take a photo or video to attach to a form.
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: Chuckun Ruop records a voice note when you choose to record an observation. Use the microphone to record sound in a video you attach to a form.
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         TARGETED_DEVICE_FAMILY: 1,2
         SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: 'NO'
